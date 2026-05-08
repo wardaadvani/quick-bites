@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Bites - Delicious Food Delivered Fast</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="logo-animation">
+                <svg class="food-icon" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L13.09 8.26L22 9L17 14.74L18.18 21.25L12 17.77L5.82 21.25L7 14.74L2 9L10.91 8.26L12 2Z" stroke="#ff7a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <h1 class="logo-text">Quick Bites</h1>
+            </div>
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <svg class="food-icon-small" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L13.09 8.26L22 9L17 14.74L18.18 21.25L12 17.77L5.82 21.25L7 14.74L2 9L10.91 8.26L12 2Z" stroke="#ff7a00" stroke-width="2"/>
+                    </svg>
+                    <span>Quick Bites</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#popular" class="nav-link">Popular</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-right">
+                <button class="nav-icon" id="searchBtn">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <circle cx="11" cy="11" r="8" stroke="#666" stroke-width="2"/>
+                        <path d="M18 18L21 21" stroke="#666" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <button class="nav-icon" id="wishlistBtn">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="cart-container">
+                    <button class="nav-icon cart-icon" id="cartBtn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <circle cx="9" cy="21" r="1" stroke="#666" stroke-width="2"/>
+                            <circle cx="20" cy="21" r="1" stroke="#666" stroke-width="2"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" stroke="#666" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+   
+
+
+
+    <!-- Hero Section - CENTER + DOWNWARD -->
+<section id="hero" class="hero">
+    <video id="heroVideo" autoplay muted loop playsinline>
+        <source src="../images/kP_ySZNf.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    
+    <!-- CENTER + DOWNWARD TEXT -->
+    <div class="hero-content hero-content-center">
+        <div class="hero-text">
+            <h1 class="hero-title">Delicious Food Delivered Fast</h1>
+            <p class="hero-subtitle">Fresh meals delivered to your doorstep in minutes.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large" id="orderNowBtn">Order Now</button>
+                <button class="btn-secondary btn-large" id="exploreMenuBtn">Explore Menu</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7 10l5 5 5-5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </div>
+</section>
+
+    <!-- Image Slider -->
+    <section class="slider-section">
+        <div class="slider-container" id="sliderContainer">
+            <div class="slider-track" id="sliderTrack"></div>
+            <button class="slider-arrow prev" id="prevBtn">‹</button>
+            <button class="slider-arrow next" id="nextBtn">›</button>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Popular Dishes</h2>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty" id="cartEmpty">
+            <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <h4>Your cart is empty</h4>
+            <p>Add some delicious items to get started!</p>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <button class="btn-primary full-width" id="checkoutBtn">Checkout</button>
+            <button class="btn-secondary full-width" id="clearCartBtn">Clear Cart</button>
+        </div>
+    </div>
+    <div id="cartOverlay" class="overlay"></div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <div class="image-modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <img id="modalImage" src="" alt="Product Image">
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobileMenuOverlay" class="mobile-menu-overlay"></div>
+
+    <script src="../javascript/app.js"></script>
+</body>
+</html>
